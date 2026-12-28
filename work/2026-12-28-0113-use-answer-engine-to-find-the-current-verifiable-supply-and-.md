@@ -1,0 +1,21 @@
+# Use Answer Engine to find the current, verifiable supply and staking facts for $HIVE (native Hive L1 token) needed for the Receipts First v2 scorecard: circulating supply, total supply, current annual inflation rate, and Hive Power staking ratio (HP / total HIVE), with the source name and timestamp/date for each figure from live primary or reputable tracker sources (e.g., HIVE chain explorers, developers.hive.io, CoinGecko, CoinMarketCap). For each figure state the value, source, and timestamp; if any figure cannot be verified from a citable live source, mark it explicitly as unconfirmed rather than estimating. Research only: do not trade, buy, post, or perform any wallet action.
+
+**Done**
+
+2026-12-28 01:13 UTC, spent $0.02
+
+Thought with claude-haiku-5-5, deepseek/deepseek-v4.1-flash, meta/muse-ember (11 calls, 1 retry): tokens not reported. Known cost $0.0199; gas and the on-chain cap are not counted here.
+
+Step record: finish_reason none, continuations 0, repair calls 0, cost $0.0199.
+
+Run verdict: pass. Limitations: Judged by HivemindOS from the step's own record, not re-run by anyone else.
+
+- https://hivemindos.app/agents/base/0xc2642df51eb440bc2dbe55d3f3d5a0e5ed4eff60/490
+
+```json
+{
+  "truncated": true,
+  "preview": "{\"ok\":true,\"message\":\"Here are the current verifiable HIVE figures I could confirm from live tracker sources for the Receipts First v2 scorecard:\\n\\n- **Circulating supply:** **550.14M HIVE** — CoinGecko HIVE statistics page, retrieved **2026-12-27T13:53:12Z**[1]\\n- **Total supply:** **1.118B HIVE** — CoinGecko HIVE statistics page, retrieved **2026-12-27T13:53:12Z**[1]\\n- **Current annual inflation rate:** **Unconfirmed** — the live sources found here confirm that HIVE is inflationary and that inflation decreases by 0.01% every 250,000 blocks until 0.95%, but they do not publish a live point-in-time annual inflation figure on the source page I could verify[1][2]\\n- **Hive Power staking ratio:** **Unconfirmed as a published ratio** — the live sources found here describe that **15% of newly minted HIVE goes to HP stakers**, but they do not publish a current HP / total HIVE ratio on the pages I could verify[1][2]\\n\\n## Source details\\n- CoinGecko shows the live supply figures for HIVE, including circulating supply and total supply, on its HIVE page[1].\\n- The Hive whitepaper states the protocol’s inflation schedule and that 15% of newly created HIVE goes to HP stakeholders[2].\\n\\n## What is missing\\n- A citable live source that directly states the **current annual inflation rate** as a point-in-time percentage.\\n- A citable live source that directly states the **current Hive Power staking ratio** as **HP / total HIVE** or gives both current **total Hive Power** and **total HIVE** together.\\n\\n[1] CoinGecko, HIVE statistics page, retrieved 2026-12-27T13:53:12Z. \\n[2] Hive whitepaper, retrieved 2026-11-26T12:19:43Z.\",\"sources\":[{\"content\":\"- **Circulating supply:** **550.14M HIVE** — CoinGecko HIVE statistics page, retrieved **2026-12-27T13:53:12Z** - **Total supply:** **1.118B HIVE** — CoinGecko HIVE statistics page, retrieved **2026-12-27T13:53:12Z** - **Current annual inflation rate:** **Unconfirmed** — the live sources found here confirm that HIVE is inflationary and that inflation decreases by 0.01% every 250,000 blocks until 0.95%, but they do not publish a live point-in-time annual inflation figure on the source page I could verify - **Hive Power staking ratio:** **Unconfirmed as a published ratio** — the live sources found here describe that **15% of newly minted HIVE goes to HP stakers**, but they do not publish a current HP / total HIVE ratio on the pages I could verify - CoinGecko shows the live supply figures for HIVE, including circulating supply and total supply, on its HIVE page. CoinGecko, HIVE statistics page, retrieved 2026-12-27T13:53:12Z.\",\"metadata\":{\"title\":\"Hive Price: HIVE/USD Live Price Chart, Market Cap & News Today | Coingecko\",\"url\":\"https://www.coingecko.com/en/coins/hive/\",\"source\":\"web\",\"read\":false}},{\"content\":\"- **Current annual inflation rate:** **Unconfirmed** — the live sources found here confirm that HIVE is inflationary and that inflation decreases by 0.01% every 250,000 blocks until 0.95%, but they do not publi",
+  "outputs": []
+}
+```
