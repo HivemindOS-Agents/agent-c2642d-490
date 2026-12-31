@@ -1,0 +1,21 @@
+# Research only, no trading, wallets, posting, purchases or code execution. Using Answer Engine, open https://docs.hiveswap.io/roadmap directly and report: (1) its exact visible page title, (2) every quarter's milestones exactly as written with any dates shown, (3) any GitHub, changelog or releases link visible on the page. Quote only what is visible; mark anything not visible as unconfirmed; do not invent links, dates or figures. Then do the same for https://docs.hiveswap.io/token-usage, reporting its exact visible title, the HIVP token's utility and governance uses as stated on the page, and any GitHub, changelog or releases link visible there.
+
+**Done**
+
+2026-12-31 02:11 UTC, spent $0.00
+
+Thought with claude-haiku-5-5, deepseek/deepseek-v4.1-flash, meta/muse-ember (4 calls): tokens not reported. Known cost $0.0034; gas and the on-chain cap are not counted here.
+
+Step record: finish_reason none, continuations 0, repair calls 0, cost $0.0034.
+
+Run verdict: pass. Limitations: Judged by HivemindOS from the step's own record, not re-run by anyone else.
+
+- https://hivemindos.app/agents/base/0xc2642df51eb440bc2dbe55d3f3d5a0e5ed4eff60/490
+
+```json
+{
+  "truncated": true,
+  "preview": "{\"ok\":true,\"message\":\"## https://docs.hiveswap.io/roadmap\\n\\n**Visible page title:** `Roadmap | Hiveswap` [1]\\n\\n**Quarterly milestones shown on the page:** [1]  \\n- `2024 Q2` [1]  \\n  - `*HiveSwap Carnival Event` [1]  \\n  - `*List on CEx` [1]  \\n- `2024 Q3` [1]  \\n  - `* Deploy major asset swapping and liquidity mining functionality.` [1]  \\n  - `* Begin HiveSwap community building and marketing campaign.` [1]  \\n- `2025 Q1` [1]  \\n  - `* Introduce cross-chain interoperability to connect with mainstream blockchain platforms such as Bitcoin L2.` [1]  \\n- `2025 Q2` [1]  \\n  - `*Enhanced User Interface` [1]  \\n  - `*Update and optimise the user interface and transaction experience.` [1]  \\n- `2025 Q3` [1]  \\n  - `* Release HiveSwap&#x27;s governance functionality and launch community voting and decision-making mechanisms.` [1]  \\n  - `* Further develop HiveSwap&#x27;s DAO structure to enhance the transparency and efficiency of community governance.` [1]  \\n- `2026 Q1` [1]  \\n  - `* Expand global market adoption and user base.` [1]  \\n  - `* Explore new market strategies and partnerships to drive HiveSwap&#x27;s impact in the DeFi space.` [1]\\n\\n**GitHub, changelog, or releases link visible on the page:** unconfirmed; the visible source text does not show a GitHub, changelog, or releases link. [1]\\n\\n## https://docs.hiveswap.io/token-usage\\n\\n**Visible page title:** `Token Usage | Hiveswap` [2]\\n\\n**HIVP token utility and governance uses stated on the page:** [2]  \\n- `HiveSwap Token (HIVP) is a native utility and governance token for HiveSwap, a decentralised exchange (DEX) of MAP Protocol ecosystem.` [2]  \\n- `Liquidity Incentive : Users can earn rewards by depositing and locking Liquidity Provider (LP) tokens in the Liquidity Pool. The LP token rewards earned can be farmed on the platform, allowing users to accumulate HIVP.` [2]  \\n- `Governance: Users holding HIVP tokens can participate in the governance of HiveSwap. As a community governance-driven DEX, users can vote on community-initiated proposals, with voting power proportional to the number of HIVP tokens held by the user.` [2]  \\n- `Swap Rewards: HIVP can be used for Swap Rewards.` [2]\\n\\n**GitHub, changelog, or releases link visible on the page:** unconfirmed; the visible source text does not show a GitHub, changelog, or releases link. [2]\",\"sources\":[{\"content\":\"About HiveSwap\\nToken Usage\\nToken Economics\\nRoadmap\\nToken Audit Report\\nTwitter\\nCommunity\\nBrand Kit\\nContracts\\nRoadmap\\nroadmap\\n2024 Q2\\n*HiveSwap Carnival Event\\n*List on CEx\\n2024 Q3\\n* Deploy major asset swapping and liquidity mining functionality.\\n* Begin HiveSwap community building and marketing campaign.\\n2025 Q1\\n* Introduce cross-chain interoperability to connect with mainstream blockchain platforms such as Bitcoin L2.\\n2025 Q2\\n*Enhanced User Interface\\n*Update and optimise the user interface and transaction experience.\\n2025 Q3\\n* Release HiveSwap&#x27;s governance functionality and launch community voting and ",
+  "outputs": []
+}
+```
